@@ -11,21 +11,20 @@ Note:  補足
 "GeoMathDotMono"   は、 Geometric , Math, Dot and Monospace Symbols　の 等幅フォントから名付けました。  
   
   
-# (2)The font I want
-# (2)私が求めるフォント 
+# (2)The font I want　私が求めるフォント 
 
 No.|Target character<br>対象とする文字|sample
 ---|---|---
 1|Ascii<br>英数字|ABC abc 123 
 2|kana and Chinese character<br>仮名と漢字|いろは　イロハ　漢字
-3|kana and Chinese character<br>変体仮名 |𛀂 - 安 U+1B002 𛀃 - 愛 U+1B003 𛀄 - 阿 U+1B004 𛀅 - 惡 U+1B005
+3|kana and Chinese character<br>変体仮名 |𛀂 - 安
 4|Geometry sign<br>幾何学記号|▲　■　〇
 5|Mathematical Symbol<br>数学記号|∂　×　∇　
 6|emoji<br>絵文字|🐶　🐵　🐑
 7|Dot<br>ドット文字|私用領域
-
-
-No.|conditions<br>条件
+  
+  
+No.|conditions　条件
 ---|---
 1|The border is continuous, not a chain line. <br>罫線が鎖線にならず連続
 2|Half-width alphanumeric: Full-width character = 1:2 <br>半角英数：全角文字＝1:2
@@ -33,32 +32,33 @@ No.|conditions<br>条件
 4|Lightweight License　<br>軽量ライセンス（改変可・商業・再配布可）
 
 # (3)Method 方法
-Based on the monospaced font "IPA Font (Ver. 003.03)" Regular, arrows, geometric shapes, mathematical symbols, and emojis have been added and modified as monospaced characters.
-等幅フォント「IPAフォント(Ver.003.03)」のゴシックをベースに、矢印記号、幾何学記号、数学記号、絵文字等を等幅フォントに追加・修正しました。  
+Based on IPA Gothic from the monospaced "IPA Font (Ver.003.03)", arrow symbols, geometric shapes, mathematical symbols, emojis, and other characters have been added and adjusted.
+等幅フォント「IPAフォント(Ver.003.03)」のIPAゴシックをベースに、矢印記号、幾何学記号、数学記号、絵文字等を等幅フォントに追加・修正しました。  
 
 ## Usage Data 利用したデータ 
-- Font「IPAフォント(Ver.003.03)」のData
+- Font「IPAフォント(Ver.003.03)」のゴシック
 - https://moji.or.jp/ipafont
   
-
+  
 ## Use Software フォント修正に使用したソフト
 - メモ帳 (notepad.exe)
 - 秀丸エディタ(Hidemaru editor)
 - FontForge
 - Visual studio code
-
+  
+  
 ## 作成するフォントの内容
 項目|内容
 :-: |:-: 
-基盤フォント<br>Base fonts|MigMix-1M
+基盤フォント<br>Base fonts|IPAフォント(Ver.003.03)のゴシック
 基準文字<br>Standard letter|罫線素片<br>BOX DRAWING
 基準文字太さ<br>Standard letter thickness|46
 全角文字サイズ<br>Full-width character size|2048×2048
 半角文字サイズ<br>Half-width character size|1024×1024
 文字隙間<br>Character gap|0
 半角と全角の等幅比|1（英+数）:2（仮名+漢字+記号）
-
-
+  
+  
 # (4)変更したフォント
 文字|unicode番号<br>「&#x〇〇〇〇；」
 :-: |:-:  
