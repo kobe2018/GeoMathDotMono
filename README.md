@@ -1,14 +1,18 @@
 # (1)Purpose 目的
 I want to express all figures, graphs and formulas in letters! You should be able to do that without using Markdown.  
 図やグラフや数式を、すべて文字で表現したい！　マークダウンを使わなくてもできるはずだ。  
+Added dot information, pixel characters, and pixel emojis to GeoMathMono. 
 GeoMathMonoにドット情報、ドット文字、ドット絵文字を追加した。
+Also changed the glyph size from 1000 x 1000 to 2048 x 2048, a power of two.
 また、グリフサイズを1000 x 1000を2の乗数の2048 x 2048とした。
   
 Note:  補足
-"GeoMathDotMono"   は、 Geometric,Math, Dot and Monospace Symbols　の 等幅フォントから名付けてます。
+"GeoMathDotMono" is named after a monospaced font featuring Geometric, Math, Dot, and Monospace Symbols.
+"GeoMathDotMono"   は、 Geometric,Math, Dot and Monospace Symbols　の 等幅フォントから名付けました。
   
   
-# (2)Preferred font conditions 欲しいフォント 
+# (2)The font I want
+# (2)私が求めるフォント 
 
 No.|Target character<br>対象とする文字|sample
 ---|---|---
@@ -16,6 +20,9 @@ No.|Target character<br>対象とする文字|sample
 2|kana and Chinese character<br>仮名と漢字|いろは　イロハ　漢字
 3|Geometry sign<br>幾何学記号|▲　■　〇
 4|Mathematical Symbol<br>数学記号|∂　×　∇　
+5|emoji<br>絵文字|🐶　🐵　🐑
+6|<br>絵文字|∂　×　∇
+
 
 No.|conditions<br>条件
 ---|---
@@ -25,11 +32,11 @@ No.|conditions<br>条件
 4|Lightweight License　<br>軽量ライセンス（改変可・商業・再配布可）
 
 # (3)Method 方法
-Based on the font 'migmix1m', the arrow symbols have also been modified aiming for monospaced fonts.  
-等幅フォント「MigMix-1M」のregularをベースに、矢印記号をはじめとした幾何学記号や数学記号を等幅フォントに追加・修正しました。  
+Based on the monospaced font "IPA Font (Ver. 003.03)" Regular, arrows, geometric shapes, mathematical symbols, and emojis have been added and modified as monospaced characters.
+等幅フォント「IPAフォント(Ver.003.03)」のregularをベースに、矢印記号、幾何学記号、数学記号、絵文字を等幅フォントに追加・修正しました。  
 
 ## Usage Data 利用したデータ 
-- Font「MigMix1M」のData
+- Font「IPAフォント(Ver.003.03)」のData
 
 ## Use Software フォント修正に使用したソフト
 - メモ帳 (notepad.exe)
