@@ -18,10 +18,11 @@ No.|Target character<br>対象とする文字|sample
 ---|---|---
 1|Ascii<br>英数字|ABC abc 123 
 2|kana and Chinese character<br>仮名と漢字|いろは　イロハ　漢字
-3|Geometry sign<br>幾何学記号|▲　■　〇
-4|Mathematical Symbol<br>数学記号|∂　×　∇　
-5|emoji<br>絵文字|🐶　🐵　🐑
-6|<br>絵文字|∂　×　∇
+3|kana and Chinese character<br>変体仮名 |𛀂 - 安 U+1B002 𛀃 - 愛 U+1B003 𛀄 - 阿 U+1B004 𛀅 - 惡 U+1B005
+4|Geometry sign<br>幾何学記号|▲　■　〇
+5|Mathematical Symbol<br>数学記号|∂　×　∇　
+6|emoji<br>絵文字|🐶　🐵　🐑
+7|Dot<br>ドット文字|私用領域
 
 
 No.|conditions<br>条件
