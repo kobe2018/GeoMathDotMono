@@ -1,14 +1,14 @@
 # (1)Purpose 目的
 I want to express all figures, graphs and formulas in letters! You should be able to do that without using Markdown.  
 図やグラフや数式を、すべて文字で表現したい！　マークダウンを使わなくてもできるはずだ。  
-Added dot information, pixel characters, and pixel emojis to GeoMathMono. 
-GeoMathMonoにドット情報、ドット文字、ドット絵文字を追加した。
-Also changed the glyph size from 1000 x 1000 to 2048 x 2048, a power of two.
-また、グリフサイズを1000 x 1000を2の乗数の2048 x 2048とした。
+Added dot information, pixel characters, and pixel emojis to GeoMathMono.  
+GeoMathMonoにドット情報、ドット文字、ドット絵文字を追加した。  
+Also changed the glyph size from 1000 x 1000 to 2048 x 2048, a power of two.  
+また、グリフサイズを1000 x 1000を2の乗数の2048 x 2048とした。  
   
-Note:  補足
-"GeoMathDotMono" is named after a monospaced font featuring Geometric, Math, Dot, and Monospace Symbols.
-"GeoMathDotMono"   は、 Geometric,Math, Dot and Monospace Symbols　の 等幅フォントから名付けました。
+Note:  補足  
+"GeoMathDotMono" is named after a monospaced font featuring Geometric, Math, Dot, and Monospace Symbols.  
+"GeoMathDotMono"   は、 Geometric , Math, Dot and Monospace Symbols　の 等幅フォントから名付けました。  
   
   
 # (2)The font I want
@@ -37,6 +37,8 @@ Based on the monospaced font "IPA Font (Ver. 003.03)" Regular, arrows, geometric
 
 ## Usage Data 利用したデータ 
 - Font「IPAフォント(Ver.003.03)」のData
+- https://moji.or.jp/ipafont
+  
 
 ## Use Software フォント修正に使用したソフト
 - メモ帳 (notepad.exe)
