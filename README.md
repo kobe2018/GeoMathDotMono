@@ -1,11 +1,11 @@
-# start
 # (1)Purpose 目的
 I want to express all figures, graphs and formulas in letters! You should be able to do that without using Markdown.  
 図やグラフや数式を、すべて文字で表現したい！　マークダウンを使わなくてもできるはずだ。  
+GeoMathMonoにドット情報、ドット文字、ドット絵文字を追加した。
+また、グリフサイズを1000 x 1000を2の乗数の2048 x 2048とした。
   
 Note:  補足
-"GeoMathMonospace"   ->  Geometric and Math Symbols are Monospaced font.  
-"GeoMathMonospace"   は、 Geometric and Math Symbols　の 等幅フォントから名付けてます。
+"GeoMathDotMono"   は、 Geometric,Math, Dot and Monospace Symbols　の 等幅フォントから名付けてます。
   
   
 # (2)Preferred font conditions 欲しいフォント 
