@@ -33,7 +33,7 @@ No.|conditions<br>条件
 
 # (3)Method 方法
 Based on the monospaced font "IPA Font (Ver. 003.03)" Regular, arrows, geometric shapes, mathematical symbols, and emojis have been added and modified as monospaced characters.
-等幅フォント「IPAフォント(Ver.003.03)」のregularをベースに、矢印記号、幾何学記号、数学記号、絵文字を等幅フォントに追加・修正しました。  
+等幅フォント「IPAフォント(Ver.003.03)」のゴシックをベースに、矢印記号、幾何学記号、数学記号、絵文字等を等幅フォントに追加・修正しました。  
 
 ## Usage Data 利用したデータ 
 - Font「IPAフォント(Ver.003.03)」のData
@@ -67,6 +67,10 @@ Based on the monospaced font "IPA Font (Ver. 003.03)" Regular, arrows, geometric
 ↓  |2193 
 ↔  |2194 
 ↕  |2195 
+↖  |2196 
+↗  |2197 
+↘  |2198 
+↙  |2199 
 ↰  |21B0 
 ↱  |21B1 
 ↲  |21B2 
@@ -80,6 +84,31 @@ Based on the monospaced font "IPA Font (Ver. 003.03)" Regular, arrows, geometric
 ⍆  |2346 
 ⍏  |234F 
 ⍖  |2356 
+⇠  |21E0 
+⇡  |21E1 
+⇢  |21E2 
+⇣  |21E3 
+⇦  |21E6 
+⇧  |21E7 
+⇨  |21E8 
+⇩  |21E9 
+⇳  |21F3 
+⬀  |2B00 
+⬁  |2B01 
+⬂  |2B02 
+⬃  |2B03 
+⬄  |2B04 
+⬅  |2B05 
+⬆  |2B06 
+⬇  |2B07 
+➡  |27A1 
+⮕  |2B95 
+⬈  |2B08 
+⬉  |2B09 
+⬊  |2B0A 
+⬋  |2B0B 
+⬌  |2B0C 
+⬍  |2B0D 
 ─  |2500 
 │  |2502 
 ╭　|256D  
