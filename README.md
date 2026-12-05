@@ -51,14 +51,13 @@ Based on IPA Gothic from the monospaced "IPA Font (Ver.003.03)", arrow symbols, 
 項目|内容
 :-: |:-: 
 基盤フォント<br>Base fonts|IPAフォント(Ver.003.03)のゴシック
-基準文字<br>Standard letter|罫線素片<br>BOX DRAWING
-基準文字太さ<br>Standard letter thickness|46
-全角文字サイズ<br>Full-width character size|2048×2048
-半角文字サイズ<br>Half-width character size|1024×1024
-文字隙間<br>Character gap|0
+基準とした文字<br>Standard letter|罫線素片<br>BOX DRAWING
+基準文字太さ<br>Standard letter thickness|46[px]
+全角文字サイズ<br>Full-width character size|2048[px] × 2048[px]
+半角文字サイズ<br>Half-width character size|1024[px] × 2048[px]
+文字隙間<br>Character gap|0[px]
 半角と全角の等幅比|1（英+数）:2（仮名+漢字+記号）
-  
-  
+    
 # (4)変更したフォント
 文字|unicode番号<br>「&#x〇〇〇〇；」
 :-: |:-:  
