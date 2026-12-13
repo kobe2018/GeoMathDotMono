@@ -1,3 +1,5 @@
+[フォントを利用した説明文](https://kobe2018.github.io/GeoMathDotMono.html) に詳細は記載しています。
+
 # (1)Purpose 目的
 I want to express all figures, graphs and formulas in letters! You should be able to do that without using Markdown.  
 図やグラフや数式を、すべて文字で表現したい！　マークダウンを使わなくてもできるはずだ。  
